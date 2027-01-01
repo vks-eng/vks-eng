@@ -3,7 +3,7 @@
 
 ### Senior Full-Stack Engineer | Python | AWS | Cloud Architecture | DevSecOps
 
-I'm a Senior Full-Stack Engineer with 5+ years of experience developing web applications, backend services, REST APIs, and cloud-native solutions.
+I'm a Senior Full-Stack Engineer with 6+ years of experience developing web applications, backend services, REST APIs, and cloud-native solutions.
 
 I work across the full software development lifecycle, from frontend and backend engineering to cloud infrastructure, CI/CD automation, and deployment.
 
